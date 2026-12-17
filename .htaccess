@@ -1,0 +1,15 @@
+Options -MultiViews
+RewriteEngine On
+
+RewriteRule ^$ html/index.html [L]
+RewriteRule ^index\.html$ html/index.html [L,NC]
+RewriteRule ^(about|contact|services|login)\.html$ html/$1.html [L,NC]
+RewriteRule ^(SuperCliente|Inicio_SuperCliente)\.html$ html/$1.html [L,NC]
+RewriteRule ^supercliente/?$ html/SuperCliente.html [L,NC]
+RewriteRule ^Style\.css$ css/Style.css [L,NC]
+RewriteRule ^Java\.js$ js/Java.js [L,NC]
+RewriteRule ^(logo\.png|rebweb\.png|favicon\.ico)$ imagenes/$1 [L,NC]
+
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
