@@ -3173,14 +3173,9 @@ body {
   object-fit: cover;
 }
 
-.cliente-card-alprecio,
 .cliente-card-crecos,
 .cliente-card-gestiona {
   padding: 0;
-}
-
-.cliente-card-alprecio {
-  background: #ff4d00;
 }
 
 .cliente-card-crecos {
@@ -3192,7 +3187,6 @@ body {
   background: #00184b;
 }
 
-.cliente-card-alprecio .cliente-logo,
 .cliente-card-crecos .cliente-logo,
 .cliente-card-gestiona .cliente-logo {
   object-fit: cover;
@@ -3208,7 +3202,6 @@ body {
   transform: scale(1.02);
 }
 
-.cliente-card-alprecio::after,
 .cliente-card-crecos::after,
 .cliente-card-gestiona::after {
   display: none;
