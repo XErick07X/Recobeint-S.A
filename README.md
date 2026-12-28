@@ -13,5 +13,12 @@ Sitio estático (HTML/CSS/JS) publicado en Netlify (`www.recobeint.com.ec`).
 - **Agrupa los cambios en un solo commit/push** antes de subirlos; evita publicar commit por commit.
 - Antes de culpar al código, revisa en Netlify: *Uso y facturación* (créditos y fechas del ciclo) y haz clic en un build `Skipped` para ver el motivo exacto en el log. Al empezar un ciclo nuevo basta con **un** push o *Trigger deploy*.
 
+## URLs limpias (Netlify)
+En producción se usan URLs cortas: `/`, `/about`, `/services`, `/contact`, `/careers`.
+`netlify.toml` + `_redirects` reescriben (200 forzado) a `html/<pagina>.html`, así la
+barra nunca muestra `/html/`. Los enlaces internos ya apuntan a esas URLs cortas.
+Canonical de cada página = su URL corta con `www`. `sitemap.xml` lista esas 5 URLs.
+Nota: en GitHub Pages (espejo) los enlaces absolutos `/about` no aplican; ahí se entra por `/html/`.
+
 ## Espejo
 GitHub Pages (mismo repo, rama `main`): https://xerick07x.github.io/Recobeint-S.A/

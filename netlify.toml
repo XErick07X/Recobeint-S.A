@@ -1,6 +1,64 @@
 [build]
   publish = "."
 
+# URLs limpias y forzadas: el navegador siempre muestra la URL corta
+# (/, /about, /services...) aunque el archivo real viva en html/.
+# Sin force, los stubs de la raiz redirigian a /html/... (URL poco profesional).
+
+[[redirects]]
+  from = "/"
+  to = "/html/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/index.html"
+  to = "/html/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/about"
+  to = "/html/about.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/about.html"
+  to = "/html/about.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/services"
+  to = "/html/services.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/services.html"
+  to = "/html/services.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/contact"
+  to = "/html/contact.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/html/contact.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/careers"
+  to = "/html/careers.html"
+  status = 200
+  force = true
+
 [[redirects]]
   from = "/careers.html"
   to = "/html/careers.html"
@@ -8,7 +66,31 @@
   force = true
 
 [[redirects]]
-  from = "/"
-  to = "/html/index.html"
+  from = "/login"
+  to = "/html/login.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/login.html"
+  to = "/html/login.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/SuperCliente.html"
+  to = "/html/SuperCliente.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/supercliente"
+  to = "/html/SuperCliente.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/Inicio_SuperCliente.html"
+  to = "/html/Inicio_SuperCliente.html"
   status = 200
   force = true
