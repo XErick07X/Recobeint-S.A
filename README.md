@@ -20,5 +20,9 @@ barra nunca muestra `/html/`. Los enlaces internos ya apuntan a esas URLs cortas
 Canonical de cada página = su URL corta con `www`. `sitemap.xml` lista esas 5 URLs.
 Nota: en GitHub Pages (espejo) los enlaces absolutos `/about` no aplican; ahí se entra por `/html/`.
 
+## Verificación de Google Search Console
+Los archivos `google*.html` de la raíz son la prueba de propiedad en Search Console.
+**No borrarlos nunca**, aunque la verificación ya esté hecha, o se pierde el acceso.
+
 ## Espejo
 GitHub Pages (mismo repo, rama `main`): https://xerick07x.github.io/Recobeint-S.A/
