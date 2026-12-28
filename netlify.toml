@@ -5,8 +5,10 @@
   from = "/careers.html"
   to = "/html/careers.html"
   status = 200
+  force = true
 
 [[redirects]]
   from = "/"
   to = "/html/index.html"
   status = 200
+  force = true
